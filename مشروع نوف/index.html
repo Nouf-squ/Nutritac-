@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutritac - النظام الذكي للتغذية</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: #8B4513;
+            color: white;
+            padding: 1rem 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 1rem;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #8B4513, #A0522D);
+            color: white;
+            text-align: center;
+            padding: 4rem 0;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #D2691E;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        
+        .features {
+            padding: 3rem 0;
+            background: white;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 2rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        
+        .feature i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Nutritac</div>
+            <nav>
+                <a href="#home">الرئيسية</a>
+                <a href="#about">عن النظام</a>
+                <a href="#features">الميزات</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Nutritac - النظام الذكي للتغذية</h1>
+            <p>نظام متكامل يستخدم الذكاء الاصطناعي لتحليل بيانات الدم وتقديم توصيات غذائية مخصصة</p>
+            <a href="#features" class="btn">تعرف أكثر</a>
+            <a href="#login" class="btn">تسجيل الدخول</a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 2rem;">ميزات النظام</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <div style="color: #dc2626; font-size: 3rem;">🔬</div>
+                    <h3>تحليل بيانات الدم</h3>
+                    <p>تحليل دقيق لبيانات الدم لتحديد الاحتياجات الغذائية</p>
+                </div>
+                <div class="feature">
+                    <div style="color: #2563eb; font-size: 3rem;">🤖</div>
+                    <h3>الذكاء الاصطناعي</h3>
+                    <p>استخدام تقنيات الذكاء الاصطناعي المتقدمة</p>
+                </div>
+                <div class="feature">
+                    <div style="color: #D2691E; font-size: 3rem;">🍽️</div>
+                    <h3>تخطيط الوجبات</h3>
+                    <p>تخطيط وجبات دقيقة ومتوازنة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة © 2023 Nutritac</p>
+            <p>مسقط، سلطنة عمان</p>
+        </div>
+    </footer>
+</body>
+</html>
